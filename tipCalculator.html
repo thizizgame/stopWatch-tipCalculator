@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+        const body = document.getElementsByTagName('body')[0];
+        const input = document.createElement('input');
+        const tip10 = document.createElement('button');
+        const tip20 = document.createElement('button');
+        const tip30 = document.createElement('button');
+        const tip40 = document.createElement('button');
+        const tip50 = document.createElement('button');
+        const total = document.createElement('p');
+        total.innerText = 'total: ';
+
+        tip10.innerText = '10%';
+        tip20.innerText = '20%';
+        tip30.innerText = '30%';
+        tip40.innerText = '40%';
+        tip50.innerText = '50%';
+
+        tip10.addEventListener('click', () => {
+            total.innerText = input.value * 1.1;
+        });
+        tip20.addEventListener('click', () => {
+            total.innerText = input.value * 1.2;
+        });
+        tip30.addEventListener('click', () => {
+            total.innerText = input.value * 1.3;
+        });
+        tip40.addEventListener('click', () => {
+            total.innerText = input.value * 1.4;
+        });
+        tip50.addEventListener('click', () => {
+            total.innerText = input.value * 1.5;
+        });
+    
+        body.appendChild(total);
+        body.appendChild(input);
+        body.appendChild(tip10);
+        body.appendChild(tip20);
+        body.appendChild(tip30);
+        body.appendChild(tip40);
+        body.appendChild(tip50);
+
+
+
+    </script>
+</body>
+</html>
